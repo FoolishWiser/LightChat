@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "apk": "qingyu-1.4.0-release.apk",
+  "sha256": "ee498e177b5bba62f98f2b70f6ecfdd44b644ef656c44118108213598806af03",
+  "size": 5752036,
+  "minSdk": 26,
+  "notes": "轻语 1.4.0 正式发布：安全加固与双源更新。"
+}
