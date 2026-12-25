@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/history_header_text"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/history_header_height"
+    android:gravity="bottom"
+    android:paddingStart="@dimen/history_header_padding_horizontal"
+    android:paddingTop="8dp"
+    android:paddingEnd="@dimen/history_header_padding_horizontal"
+    android:paddingBottom="4dp"
+    android:textColor="@color/text_secondary"
+    android:textSize="@dimen/history_group_title_size"
+    android:textStyle="bold" />

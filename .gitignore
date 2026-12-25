@@ -1,0 +1,25 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+# Local signing / environment material (never commit)
+*.jks
+*.keystore
+*.keystore.bak
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+# Build outputs and staged release artifacts
+dist/
+# Local scratch
+.DS_Store
+*.log

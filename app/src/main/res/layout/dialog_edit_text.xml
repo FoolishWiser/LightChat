@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/dialog_padding"
+    android:paddingTop="8dp"
+    android:paddingEnd="@dimen/dialog_padding"
+    android:paddingBottom="4dp">
+
+    <EditText
+        android:id="@+id/edit_text_input"
+        style="@style/Widget.Qingyu.SettingsEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_input_edit"
+        android:importantForAutofill="no"
+        android:inputType="text" />
+</LinearLayout>

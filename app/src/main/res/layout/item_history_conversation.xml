@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginBottom="2dp"
+    android:background="@drawable/bg_history_item"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:longClickable="true"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/history_item_padding_horizontal"
+    android:paddingTop="@dimen/history_item_padding_vertical"
+    android:paddingEnd="4dp"
+    android:paddingBottom="@dimen/history_item_padding_vertical">
+
+    <ImageView
+        android:id="@+id/history_pin"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_marginEnd="6dp"
+        android:contentDescription="@string/history_pin_marker"
+        android:src="@drawable/ic_pin"
+        android:visibility="gone"
+        app:tint="@color/brand_primary" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/history_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/history_item_title_size" />
+
+        <TextView
+            android:id="@+id/history_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/history_item_sub_size" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/history_more"
+        android:layout_width="@dimen/icon_button_size_small"
+        android:layout_height="@dimen/icon_button_size_small"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/action_conversation_menu"
+        android:padding="8dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_more"
+        app:tint="@color/icon_tint_muted" />
+</LinearLayout>

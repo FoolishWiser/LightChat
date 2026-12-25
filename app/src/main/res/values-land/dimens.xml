@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="top_bar_height">48dp</dimen>
+    <dimen name="page_horizontal">10dp</dimen>
+    <dimen name="page_vertical">8dp</dimen>
+    <dimen name="settings_section_vertical">9dp</dimen>
+    <dimen name="chat_list_horizontal">10dp</dimen>
+    <dimen name="chat_list_vertical">6dp</dimen>
+    <dimen name="message_vertical_gap">4dp</dimen>
+    <dimen name="message_horizontal_gap">8dp</dimen>
+    <dimen name="bubble_padding_horizontal">12dp</dimen>
+    <dimen name="bubble_padding_vertical">8dp</dimen>
+    <dimen name="input_bar_vertical">6dp</dimen>
+    <dimen name="pending_strip_height">56dp</dimen>
+    <dimen name="pending_thumb_size">48dp</dimen>
+    <dimen name="input_min_height">38dp</dimen>
+    <dimen name="settings_card_padding">12dp</dimen>
+    <dimen name="history_header_height">40dp</dimen>
+    <dimen name="history_item_padding_vertical">8dp</dimen>
+</resources>

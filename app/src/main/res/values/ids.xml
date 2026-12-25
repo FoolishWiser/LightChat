@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tag_image_loader" type="id" />
+    <item name="tag_sources_signature" type="id" />
+    <item name="tag_tool_steps_signature" type="id" />
+</resources>
