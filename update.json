@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "apk": "qingyu-1.4.0-release.apk",
-  "sha256": "ee498e177b5bba62f98f2b70f6ecfdd44b644ef656c44118108213598806af03",
-  "size": 5752036,
+  "versionCode": 7,
+  "versionName": "1.4.1",
+  "apk": "qingyu-1.4.1-release.apk",
+  "sha256": "fafce1dd5ad63759af392857ed9239505dc307af13ebce50751c1582a710766c",
+  "size": 5752563,
   "minSdk": 26,
-  "notes": "轻语 1.4.0 正式发布：安全加固与双源更新。"
+  "notes": "修复助手回复的展示顺序：深度思考、工具步骤、搜索状态和参考来源排在最终回答之前；流式生成时，回答在过程区下方继续展开。"
 }
