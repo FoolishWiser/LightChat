@@ -237,7 +237,8 @@ class ChatAdapter(private val callbacks: Callbacks) : RecyclerView.Adapter<Recyc
                 binding.reasoningBody.text = ""
             }
 
-            // 正文：流式期间用纯文本避免频繁重排，结束后渲染 Markdown
+            // 正文：位于工具步骤、搜索状态和参考来源之后，随着流式回复增长始终作为过程区的后续内容。
+            // 流式期间用纯文本避免频繁重排，结束后渲染 Markdown
             binding.assistantText.isVisible = content.isNotBlank()
             if (content.isNotBlank()) {
                 if (message.isStreaming) {
@@ -379,6 +380,19 @@ class ChatAdapter(private val callbacks: Callbacks) : RecyclerView.Adapter<Recyc
                     }
                 }
                 }
+            }
+
+            // 正文紧接在过程区之后。思考面板自带下间距；只有前面的搜索过程或来源可见时才需要额外留白。
+            val hasEvidenceBeforeAnswer = showToolSteps || searchText != null || showSources
+            val answerGap = if (hasEvidenceBeforeAnswer) {
+                context.resources.getDimensionPixelSize(R.dimen.message_vertical_gap)
+            } else {
+                0
+            }
+            val answerParams = binding.assistantText.layoutParams as LinearLayout.LayoutParams
+            if (answerParams.topMargin != answerGap) {
+                answerParams.topMargin = answerGap
+                binding.assistantText.layoutParams = answerParams
             }
 
             // 错误横幅

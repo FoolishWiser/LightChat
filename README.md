@@ -114,7 +114,7 @@ bash scripts/verify-apk.sh
 
 ## 测试与已知限制
 
-`./gradlew testDebugUnitTest` 会运行 25 个测试类，覆盖流解析、请求构造、搜索清洗、工具预算、历史保留、Markdown/LaTeX、设置页冒烟测试以及多源更新回退、清单校验、下载断点续传和摘要校验。`./gradlew lintDebug` 执行 Android Lint。测试使用本机回环服务或模拟数据，不依赖真实 API Key。
+`./gradlew testDebugUnitTest` 会运行 26 个测试类，覆盖流解析、请求构造、搜索清洗、工具预算、历史保留、Markdown/LaTeX、消息区过程与回答顺序的布局回归、设置页冒烟测试以及多源更新回退、清单校验、下载断点续传和摘要校验。`./gradlew lintDebug` 执行 Android Lint。测试使用本机回环服务或模拟数据，不依赖真实 API Key。
 
 - 应用是本地优先的单机侧载客户端，不提供云同步或多端历史同步。
 - 模型回答质量、可用模型与额度取决于你选择的服务；公共搜索页结构变化可能影响某个引擎，客户端会回退到其他引擎。

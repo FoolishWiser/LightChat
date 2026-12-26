@@ -83,13 +83,7 @@
                 android:visibility="gone" />
         </LinearLayout>
 
-        <TextView
-            android:id="@+id/assistant_text"
-            style="@style/Widget.Qingyu.Bubble.Assistant"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="start" />
-
+        <!-- 展示顺序：思考 → 工具步骤 / 搜索状态 / 参考来源 → 最终正文 → 错误与操作。 -->
         <LinearLayout
             android:id="@+id/tool_steps_container"
             android:layout_width="match_parent"
@@ -164,6 +158,14 @@
                 android:layout_height="wrap_content"
                 android:orientation="vertical" />
         </LinearLayout>
+
+        <!-- 正文必须排在过程区之后：流式生成回答时，页面从参考来源下方继续向下展开。 -->
+        <TextView
+            android:id="@+id/assistant_text"
+            style="@style/Widget.Qingyu.Bubble.Assistant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start" />
 
         <LinearLayout
             android:id="@+id/error_banner"
