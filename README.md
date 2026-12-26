@@ -4,18 +4,20 @@
 
 ## 下载安装
 
-当前公开版本为 **1.4.0**（versionCode 6），采用独立的公开发布签名。
+当前公开版本为 **1.4.1**（versionCode 7），采用独立的公开发布签名。
 
 | 下载方式 | 地址 |
 | --- | --- |
-| Gitee（国内推荐） | [qingyu-1.4.0-release.apk](https://gitee.com/FoolishWiser/LightChat/raw/updates/qingyu-1.4.0-release.apk) |
-| GitHub Releases | [v1.4.0](https://github.com/FoolishWiser/LightChat/releases/tag/v1.4.0) |
-| GitHub 更新镜像 | [qingyu-1.4.0-release.apk](https://raw.githubusercontent.com/FoolishWiser/LightChat/updates/qingyu-1.4.0-release.apk) |
+| Gitee（国内推荐） | [qingyu-1.4.1-release.apk](https://gitee.com/FoolishWiser/LightChat/raw/updates/qingyu-1.4.1-release.apk) |
+| GitHub Releases | [v1.4.1](https://github.com/FoolishWiser/LightChat/releases/tag/v1.4.1) |
+| GitHub 更新镜像 | [qingyu-1.4.1-release.apk](https://raw.githubusercontent.com/FoolishWiser/LightChat/updates/qingyu-1.4.1-release.apk) |
 | 更新清单（Gitee 主源） | [update.json](https://gitee.com/FoolishWiser/LightChat/raw/updates/update.json) |
 
-校验值见更新清单中的 `size` 与 `sha256`。下载后可在 Linux、macOS 或 PowerShell 中核对：`sha256sum qingyu-1.4.0-release.apk`（PowerShell 使用 `Get-FileHash -Algorithm SHA256`）。
+校验值见更新清单中的 `size` 与 `sha256`。下载后可在 Linux、macOS 或 PowerShell 中核对：`sha256sum qingyu-1.4.1-release.apk`（PowerShell 使用 `Get-FileHash -Algorithm SHA256`）。
 
-> **从旧个人版升级**：仓库没有公开旧历史；1.4.0 是首个公开版本，使用全新生成并保存在仓库外的发布密钥签名。旧个人版 1.3.1 使用不同证书，**不能直接覆盖安装**，需要先卸载旧版再安装 1.4.0。卸载会清除应用私有目录中的会话、图片与设置；当前不提供跨签名自动迁移。安装后请重新配置 API Key。
+> **从旧个人版升级**：仓库没有公开旧历史；1.4.0 是首个公开版本，使用全新生成并保存在仓库外的发布密钥签名。旧个人版 1.3.1 使用不同证书，**不能直接覆盖安装**，需要先卸载旧版再安装当前公开版本。卸载会清除应用私有目录中的会话、图片与设置；当前不提供跨签名自动迁移。安装后请重新配置 API Key。
+>
+> **从 1.4.0 升级**：1.4.1 与此前公开版本使用同一发布签名，可直接覆盖安装，或等待应用内更新提示；无需卸载，也不会清除本机会话与设置。
 >
 > **仅使用你自己的凭据**：公开版本已移除内置共享 API Key，不包含任何维护者个人凭据或旧发布证书。首次使用前请打开“设置 → API Key”填写自己的 API Key。
 
